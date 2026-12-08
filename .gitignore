@@ -1,0 +1,21 @@
+# Data (never committed; see AGENTS.md)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Model artefacts and indexes
+*.faiss
+*.pt
+*.bin
+models/

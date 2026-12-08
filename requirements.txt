@@ -1,0 +1,26 @@
+# Core data handling
+pandas>=2.2
+pyarrow>=16.0
+numpy>=1.26
+
+# Embeddings (CLIP) and fine-tuning
+torch>=2.3
+transformers>=4.41
+Pillow>=10.0
+
+# Retrieval
+faiss-cpu>=1.8
+
+# Ranking
+# TODO(agent): ranking model library not decided; lightgbm assumed as a placeholder.
+lightgbm>=4.3
+scikit-learn>=1.5
+
+# Serving
+fastapi>=0.111
+uvicorn>=0.30
+pydantic>=2.7
+
+# Testing and linting
+pytest>=8.2
+ruff>=0.5
