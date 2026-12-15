@@ -4,10 +4,11 @@ seed: 42
 paths:
   raw_dir: data/raw
   processed_dir: data/processed
+  images_dir: data/raw/images
 
 split:
   # Time-based split: train on transactions before train_end, test on transactions from test_start.
-  train_end: null   # TODO(agent): set once the dataset date range is inspected
+  train_end: null # TODO(agent): set once the dataset date range is inspected
   test_start: null
 
 eval:

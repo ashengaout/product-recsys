@@ -19,3 +19,7 @@ __pycache__/
 *.pt
 *.bin
 models/
+
+# Claude Code (personal setup, not shared)
+.claude/
+CLAUDE.md
